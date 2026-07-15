@@ -1,0 +1,27 @@
+# --- Secrets (Rule 3: never commit secrets or customer/scan data) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*_credentials.json
+service-account*.json
+secrets/
+
+# --- Node / Next.js ---
+node_modules/
+# Next.js build output + generated types, for every static-export app (frontend/, website/).
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
